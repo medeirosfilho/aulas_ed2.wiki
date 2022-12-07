@@ -20,7 +20,26 @@ Um dos pricipais livros sobre a temática é o Algortimos, do Cormen et al.
 ![](https://i.zst.com.br/thumbs/12/e/2d/14195558.jpg)
 
 
+### Eficiência dos algoritmos
 
+Complexidade de Algoritmos analisa um algoritmo em "nível de idealização/definição"— isto é, ignorando qualquer implementação de linguagens específicas ou hardware. Nós queremos comparar algoritmos em termos do que eles são: Ideias de como algo é computado.
+
+Comparar o tempo que algoritmos levam para executar em milissegundos não são parâmetros para dizer que um algoritmo é melhor que o outro.
+
+É possível que códigos mal escritos em Golang rodem muito mais rápido (até certo ponto) do que o mesmo código escrito em C# ou Java.
+
+Vamos analisar duas soluções para o famoso problema Two Sum, que verifica se existem 2 números cuja soma resulte na entrada específica (alvo) e retorna as posições dos números encontrados:
+
+`unc twoSum(nums []int, target int) (index1, index2 int) {
+	for index1, _ := range nums {
+		for index2, _ := range nums {
+			if nums[index1]+nums[index2] == target {
+				return index1, index2
+			}
+		}
+	}
+	return -1, -1
+}`
 
 
 
