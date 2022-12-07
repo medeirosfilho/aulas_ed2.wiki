@@ -30,6 +30,7 @@ Comparar o tempo que algoritmos levam para executar em milissegundos não são p
 
 Vamos analisar duas soluções para o famoso problema Two Sum, que verifica se existem 2 números cuja soma resulte na entrada específica (alvo) e retorna as posições dos números encontrados:
 
+Segue o exemplo 1 na linguagem Go:
 ```
 func twoSum(nums []int, target int) (index1, index2 int) {
 	for index1, _ := range nums {
@@ -43,6 +44,22 @@ func twoSum(nums []int, target int) (index1, index2 int) {
 }
 ```
 
+E o exemplo 2 na linguagem Kotlin:
+```
+fun twoSum(nums: IntArray, target: Int): Pair<Int, Int> {
+    val seen = hashMapOf<Int, Int>()
+
+    nums.forEachIndexed { index, value ->
+        if (seen.contains(target - value)) {
+            return Pair(seen[target - value]!!, index)
+        }
+        seen.put(value, index)
+    }
+
+    return Pair(-1, -1)
+
+}
+```
 
 
 
