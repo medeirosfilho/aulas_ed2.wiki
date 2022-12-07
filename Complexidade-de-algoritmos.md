@@ -16,7 +16,10 @@ Algumas das principais categorias/técnicas são:
 Existem também Estrutura de Dados que são utilizados nessas e outras técnicas para ajudar na eficiência desses algoritmos. Como por exemplo: (Grafos, Árvores, Heaps, Tabelas Hash, Pilhas e Filas) **Você precisa saber utilizá-las!**
 
 Um dos pricipais livros sobre a temática é o Algortimos, do Cormen et al.
-![](https://www.google.com.br/url?sa=i&url=https%3A%2F%2Fwww.amazon.com.br%2FAlgoritmos-Teoria-Pr%25C3%25A1tica-Thomas-Cormen%2Fdp%2F8535236996&psig=AOvVaw3E47cQmS_vz2XFuo0U9re1&ust=1670461707356000&source=images&cd=vfe&ved=0CBAQjRxqFwoTCOjkwPKo5vsCFQAAAAAdAAAAABAN)
+
+![](https://i.zst.com.br/thumbs/12/e/2d/14195558.jpg)
+
+
 
 
 
