@@ -1,4 +1,4 @@
-## Complexidade
+## Algoritmos
 
 Ao trabalhar com algoritmos, é comum que se encontre problemas ou gargalos de eficiência à medida que ele escala em tamanho ou complexidade. Entender a complexidade do algoritmo que se está criando ou aplicando é fundamental para planejar o trabalho com qualidade e estabilidade.
 
@@ -14,6 +14,9 @@ Algumas das principais categorias/técnicas são:
 - Search and Sorting
 
 Existem também Estrutura de Dados que são utilizados nessas e outras técnicas para ajudar na eficiência desses algoritmos. Como por exemplo: (Grafos, Árvores, Heaps, Tabelas Hash, Pilhas e Filas) **Você precisa saber utilizá-las!**
+
+Um dos pricipais livros sobre a temática é o Algortimos, do Cormen et al.
+
 
 
 
