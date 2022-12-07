@@ -60,7 +60,16 @@ fun twoSum(nums: IntArray, target: Int): Pair<Int, Int> {
 
 }
 ```
+Rodando as duas soluções com o arrays de até 1000 elementos, o algoritmo em Go é muito mais rápido que Kotlin, demorando apenas alguns nanosegundos para encontrar o resultado, enquanto Kotlin demora poucos milisegundos na maioria dos casos.
 
+Será que podemos afirmar que o algoritmo em Go é melhor que o em Kotlin?
+
+Para isso, precisamos definir o que realmente é um “algoritmo melhor”.
+
+Podemos dizer que o melhor algoritmo para resolver um problema é aquele que possui a menor complexidade de tempo e espaço. Em outras palavras, é o algoritmo que, conforme a entrada cresce tendendo ao infinito, é aquele que apresenta a menor variação de tempo e memória utilizada para terminar.
+
+Rodando os mesmos algoritmos com entradas variando de 0 a 1 milhão e extraindo o tempo de execução podemos montar o seguinte gráfico:
+![](https://miro.medium.com/max/720/1*qOxp6KZTGa505NFE7VNZcg.webp)
 
 
 
