@@ -69,7 +69,17 @@ Para isso, precisamos definir o que realmente é um “algoritmo melhor”.
 Podemos dizer que o melhor algoritmo para resolver um problema é aquele que possui a menor complexidade de tempo e espaço. Em outras palavras, é o algoritmo que, conforme a entrada cresce tendendo ao infinito, é aquele que apresenta a menor variação de tempo e memória utilizada para terminar.
 
 Rodando os mesmos algoritmos com entradas variando de 0 a 1 milhão e extraindo o tempo de execução podemos montar o seguinte gráfico:
+
 ![](https://miro.medium.com/max/720/1*qOxp6KZTGa505NFE7VNZcg.webp)
+
+Conforme a entrada cresce, o tempo de execução em Kotlin varia muito pouco, apresentando valores entre 0 e 234 milisegundos. Já Go, apresenta tempos de execução entre 0 e 15 minutos com entradas muito grandes.
+
+Um algoritmo pode ser melhor que outro quando processa poucos dados, porém pode ser muito pior conforme o dado cresce.
+
+A Análise de complexidade nos permite medir o quão rápido um programa executa suas computações. Exemplos de computações são: Operações de adição e multiplicação; comparações; pesquisa de elementos em um conjunto de dados; determinar o caminho mais curto entre diferentes pontos; ou até verificar a presença de uma expressão regular em uma string.
+Claramente, a computação está sempre presente em programas de computadores.
+
+Entender este conceito permitirá que continue estudando algoritmos com um melhor entendimento da teoria por trás deles.
 
 
 
