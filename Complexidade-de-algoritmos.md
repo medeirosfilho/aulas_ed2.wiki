@@ -30,17 +30,18 @@ Comparar o tempo que algoritmos levam para executar em milissegundos não são p
 
 Vamos analisar duas soluções para o famoso problema Two Sum, que verifica se existem 2 números cuja soma resulte na entrada específica (alvo) e retorna as posições dos números encontrados:
 
-`Func twoSum(nums []int, target int) (index1, index2 int) {`
-	`for index1, _ := range nums {`
-		`for index2, _ := range nums {`
-			`if nums[index1]+nums[index2] == target {`
-				`return index1, index2`
-			`}`
-		`}`
-	`}`
-	`return -1, -1`
-`}`
-
+```
+func twoSum(nums []int, target int) (index1, index2 int) {
+	for index1, _ := range nums {
+		for index2, _ := range nums {
+			if nums[index1]+nums[index2] == target {
+				return index1, index2
+			}
+		}
+	}
+	return -1, -1
+}
+```
 
 
 
